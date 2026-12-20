@@ -49,6 +49,15 @@ Verluna is a GTM Engineering consultancy and open-source lab in Berlin. We build
 
 ---
 
+### Co-founders
+
+| Co-founder | Role | Focus |
+|---|---|---|
+| **Tolga Oral** ([@MonetixPayne](https://github.com/MonetixPayne)) | Co-founder · Revenue Systems & Applied AI | Applied AI engineering, European B2B GTM architecture (UWG §7 / GDPR), owned CRM revenue infrastructure, attribution diagnostics, and native macOS product builds (`Wingman`, `Sidekick`, `Trove`). |
+| **Oguz Oral** ([@ozlar34](https://github.com/ozlar34)) | Co-founder · Agent Operations & Evals | AI operations, production workflow automation (`n8n`, Supabase), LLM-as-judge evaluation and drift-detection harnesses, human-in-the-loop guardrails, knowledge ops, and team enablement (following 8 years scaling international community operations). |
+
+---
+
 ### How We Build
 
 - **Owned infrastructure:** Everything ships inside your own accounts, repositories, and cloud. No vendor lock-in.
